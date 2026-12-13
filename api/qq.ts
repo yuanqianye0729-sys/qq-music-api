@@ -2,7 +2,7 @@ import handleRequest from '../src/serverless/index';
 
 export const config = { runtime: 'edge' };
 
-// 允许网页（TFPhone）跨域调用
+// 允许网页跨域调用
 const CORS_HEADERS: Record<string, string> = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, POST, OPTIONS',
