@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "qq-music-api-cloudflare",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-14",
+  "workers_dev": true,
+  "vars": {
+    "QQ_PLAYBACK_HINTS_ENABLED": "true",
+    "QQ_PLAYBACK_FALLBACK_ENABLED": "true",
+    "QQ_PTLOGIN_HTTP_ENABLED": "true"
+  },
+  "durable_objects": {
+    "bindings": [
+      { "name": "QQ_QR_CHANNEL", "class_name": "QqQrChannel" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["QqQrChannel"] }
+  ]
+}
