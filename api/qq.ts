@@ -1,6 +1,6 @@
 import handleRequest from '../src/serverless/index';
 
-export const config = { runtime: 'edge' };
+export const config = { runtime: 'edge', regions: ['hkg1'] };
 
 // 允许网页跨域调用
 const CORS_HEADERS: Record<string, string> = {
